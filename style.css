@@ -426,6 +426,199 @@ a {
 .badge-blue { background-color: var(--bold-blue); color: #fff; }
 .badge-yellow { background-color: var(--bold-yellow); color: var(--border-color); }
 .badge-green { background-color: var(--bold-green); color: #fff; }
+.badge-purple { background-color: var(--bold-purple); color: #fff; }
+
+/* ================= PROJECTS & PR SECTION ================= */
+.project-card {
+    background-color: #ffffff;
+    border: var(--border-thickness) solid var(--border-color);
+    box-shadow: var(--box-shadow-bold);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.project-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: var(--box-shadow-hover);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 14px;
+    gap: 12px;
+}
+
+.project-title {
+    font-size: 1.35rem;
+    color: var(--border-color);
+    margin-bottom: 8px;
+}
+
+.project-desc {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin-bottom: 20px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.mini-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    font-family: 'Space Grotesk', sans-serif;
+    padding: 3px 8px;
+    border: 1.5px solid var(--border-color);
+    background-color: var(--bg-alt);
+    color: var(--text-main);
+    text-transform: uppercase;
+}
+
+.project-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-card {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    border: 2px solid var(--border-color);
+    box-shadow: 2px 2px 0px var(--border-color);
+    background-color: var(--bold-yellow);
+    color: var(--border-color);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.btn-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0px var(--border-color);
+    background-color: var(--bold-orange);
+    color: #ffffff;
+}
+
+/* Sub-heading for sections */
+.subheading-title {
+    font-size: 1.5rem;
+    margin: 40px 0 20px 0;
+    color: var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.subheading-title::after {
+    content: '';
+    flex: 1;
+    height: 3px;
+    background-color: var(--border-color);
+}
+
+/* Pull Request Cards */
+.pr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.pr-card {
+    background-color: #ffffff;
+    border: var(--border-thickness) solid var(--border-color);
+    box-shadow: var(--box-shadow-bold);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pr-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: var(--box-shadow-hover);
+}
+
+.pr-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.pr-repo {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    font-family: monospace;
+}
+
+.pr-status-badge {
+    font-size: 0.7rem;
+    font-weight: 800;
+    font-family: 'Space Grotesk', sans-serif;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border: 2px solid var(--border-color);
+    background-color: #22C55E;
+    color: #ffffff;
+    box-shadow: 2px 2px 0px var(--border-color);
+}
+
+.pr-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--border-color);
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.pr-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    border-top: 2px dashed #E2E8F0;
+    padding-top: 12px;
+    margin-top: 8px;
+}
+
+.pr-link {
+    font-weight: 700;
+    color: var(--bold-blue);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pr-link:hover {
+    text-decoration: underline;
+    color: var(--bold-orange);
+}
+
+.section-cta {
+    margin-top: 30px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
 
 .achievement-card h3 {
     font-size: 1.3rem;
